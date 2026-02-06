@@ -915,3 +915,6 @@ config/database.yml
 *.zip
 
 # ===== END =====
+/generated/prisma
+dev.db
+prisma/dev.db
